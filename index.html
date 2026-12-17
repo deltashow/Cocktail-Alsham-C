@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>كوكتيل الشام - كارت الولاء</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./imges/logo.png?v=1" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./imges/logo.png?v=1" />
+  <link rel="shortcut icon" type="image/png" href="./imges/logo.png?v=1" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./imges/logo.png?v=1" />
+  <meta name="msapplication-TileImage" content="./imges/logo.png?v=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- دخلة الموقع باللوجو بحجمه الطبيعي -->
+  <div class="intro-splash" id="introSplash" aria-hidden="true">
+    <div class="intro-box">
+      <img src="imges/logo.png" alt="شعار كوكتيل الشام" class="intro-logo" />
+      <span class="intro-title">كوكتيل الشام</span>
+      <span class="intro-sub">عصائر فريش • كنافة • بليلة</span>
+    </div>
+  </div>
+
+  <!-- الهيدر الثابت -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#hero" class="brand-header">
+        <img src="imges/logo.png" alt="لوجو كوكتيل الشام" class="header-logo" />
+        <div class="header-title-wrap">
+          <span class="header-title">كوكتيل الشام</span>
+          <span class="header-sub">عصائر • كنافة • بليلة</span>
+        </div>
+      </a>
+      <nav class="header-nav">
+        <a href="#gallery">الصور</a>
+        <a href="#loyalty">كارت الولاء</a>
+        <a href="#lookup">استخراج الكارت</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- قسم البداية بعد الهيدر (#hero) -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tag">طعم أصيل وفريش يومياً</span>
+      <h1>كوكتيل الشام</h1>
+      <p>عصائر طبيعية فريش، كنافة بالأطعم المختلفة، بليلة بالمكسرات والعسل، وأجواء تفتح النفس في فرعينا.</p>
+      <div class="hero-actions">
+        <a href="#loyalty" class="btn-primary">اجمع أختامك — الخامس مجاناً</a>
+        <a href="#lookup" class="btn-outline">استخرج كارتك الآن</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- الشريط المتحرك للصور من imges/img_1.png إلى imges/img_13.png بمقاس كارت العمل وليد ذهبي متحرك -->
+  <section class="gallery-section" id="gallery">
+    <div class="gold-led-track" aria-hidden="true">
+      <div class="gold-led-beam"></div>
+    </div>
+    <div class="marquee" aria-label="معرض صور كوكتيل الشام">
+      <div class="marquee-track" id="marqueeTrack">
+        <div class="slide-item"><img src="imges/img_2.png" alt="صورة 2" /></div>
+        <div class="slide-item"><img src="imges/img_3.png" alt="صورة 3" /></div>
+        <div class="slide-item"><img src="imges/img_4.png" alt="صورة 4" /></div>
+        <div class="slide-item"><img src="imges/img_6.png" alt="صورة 6" /></div>
+        <div class="slide-item"><img src="imges/img_7.png" alt="صورة 7" /></div>
+        <div class="slide-item"><img src="imges/img_8.png" alt="صورة 8" /></div>
+        <div class="slide-item"><img src="imges/img_9.png" alt="صورة 9" /></div>
+        <div class="slide-item"><img src="imges/img_10.png" alt="صورة 10" /></div>
+        <div class="slide-item"><img src="imges/img_11.png" alt="صورة 11" /></div>
+        <div class="slide-item"><img src="imges/img_12.png" alt="صورة 12" /></div>
+        <div class="slide-item"><img src="imges/img_13.png" alt="صورة 13" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- باقي الموقع على خلفية الفواكه البيضاء -->
+  <main class="main-content" id="loyalty">
+    <div class="container">
+      <div class="card">
+        <div class="brand">
+          <div class="card-brand-left">
+            <img src="imges/logo.png" alt="لوجو كوكتيل الشام" class="card-logo" />
+            <div>
+              <h1>كوكتيل الشام</h1>
+              <small>بطاقة الولاء الرقمية (5 زيارات)</small>
+            </div>
+          </div>
+          <span class="badge">الخامس مجاناً</span>
+        </div>
+
+        <div class="branches-box">
+            <div class="branch-item">
+            <div class="branch-title">📍 الفرع الأول — سافانا دمياط الجديدة</div>
+            <div class="branch-desc">سافانا - دمياط الجديدة</div>
+            <div class="branch-actions">
+              <button type="button" class="whatsapp small-btn" onclick="contactBranchWhatsApp(1)">
+                💬 واتساب فرع سافانا (01094563667)
+              </button>
+              <a
+                href="https://maps.app.goo.gl/CkEYwHyMvmn9YzH49?g_st=ic"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="map-btn"
+              >
+                🗺️ موقع الفرع على الخريطة
+              </a>
+            </div>
+          </div>
+
+          <div class="branch-item">
+            <div class="branch-title">📍 الفرع الثاني — المركزية</div>
+            <div class="branch-desc">المركزية - أمام البنك الأهلي - بجوار حرب</div>
+            <div class="branch-actions">
+              <button type="button" class="whatsapp small-btn" onclick="contactBranchWhatsApp(2)">
+                💬 واتساب الفرع الثاني (01035415910)
+              </button>
+               <a
+                href="https://maps.app.goo.gl/kbXogUm9GXkYp38CA?g_st=ic"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="map-btn"
+              >
+                🗺️ موقع الفرع على الخريطة
+              </a>
+            </div>
+          </div>
+
+        
+        </div>
+
+        <div class="customer-meta">
+          <div><strong>العميل:</strong> <span id="custName">ضيفنا العزيز</span></div>
+          <div><strong>رقم الهاتف:</strong> <span id="custPhone">-</span></div>
+        </div>
+
+        <div class="stamps" id="stampsGrid"></div>
+
+        <div class="status" id="statusText">
+          اجمع 4 أختام واحصل على الـ 5 مجاناً!
+        </div>
+
+        <div class="generated-card-wrap hidden" id="generatedCardWrap">
+          <div class="generated-card-header">
+            <span>🎟️ صورة كارت الزيارات الخاص بك</span>
+            <button type="button" class="download-btn" onclick="downloadLoyaltyCardImage()">
+              ⬇️ تحميل صورة الكارت
+            </button>
+          </div>
+          <img id="generatedCardImg" alt="صورة كارت الولاء - كوكتيل الشام" />
+        </div>
+      </div>
+
+      <div class="box" id="lookup">
+        <h2>استخراج / عرض كارت عميل</h2>
+        <input type="text" id="lookupName" placeholder="اسم العميل (مثال: محمود)" />
+        <input type="tel" id="lookupPhone" placeholder="اكتب رقم هاتفك لاستخراج الكارت" />
+        <button type="button" onclick="loadCustomer()">عرض واستخراج صورة الكارت</button>
+        <p class="muted">اكتب اسمك أو رقم موبايلك لعرض أختامك المسجلة من الكاشير واستخراج صورة الكارت فوراً.</p>
+      </div>
+
+      <!-- زر الكاشير باسم مختصر -->
+      <button type="button" class="pin-toggle" id="toggleCashierBtn" onclick="promptCashierLogin()">
+        كاشير
+      </button>
+
+      <!-- لوحة الكاشير والتقرير ومسح التسجيلات -->
+      <div class="box hidden" id="cashierPanel">
+        <div class="cashier-top">
+          <h2>لوحة الكاشير</h2>
+          <button type="button" onclick="logoutCashier()" class="lock-btn">قفل اللوحة</button>
+        </div>
+        <input type="tel" id="cashierPhone" placeholder="رقم هاتف العميل (مثال: 015xxxxxxxx)" />
+        <input type="text" id="cashierName" placeholder="اسم العميل (مثال: محمود)" />
+        <div class="row">
+          <button type="button" onclick="addStamp()">+ إضافة زيارة</button>
+          <button type="button" class="orange" onclick="redeemFree()">صرف الـ 5 مجاناً</button>
+        </div>
+        <button type="button" class="reset" onclick="resetCard()">تصفير الكارت</button>
+        <button type="button" class="whatsapp" id="waBtn" onclick="openWhatsApp()">
+          💬 إرسال رسالة للعميل على واتساب
+        </button>
+        <div class="muted" id="cashierMsg">جاهز لتسجيل الزيارات وحفظها (النظام: 4 زيارات + الـ 5 مجاناً).</div>
+
+        <!-- خانة مسح التسجيلات -->
+        <div class="delete-records-box" id="deleteRecordsBox">
+          <h3>🗑️ مسح التسجيلات والعملاء</h3>
+          <select id="deleteCustomerSelect" class="delete-select">
+            <option value="">اختر عميلاً من القائمة أو اكتب رقمه فوق</option>
+          </select>
+          <div class="row">
+            <button type="button" class="danger-btn" onclick="deleteSelectedOrTypedCustomer()">
+              مسح العميل المحدد
+            </button>
+            <button type="button" class="danger-outline-btn" onclick="deleteAllCustomersRecords()">
+              مسح كل التسجيلات
+            </button>
+          </div>
+          <p class="muted">يفضّل استخراج تقرير PDF أولاً قبل مسح كل التسجيلات.</p>
+        </div>
+
+        <!-- تقرير الكاشير المدمج -->
+        <div class="report-box" id="cashierReportBox">
+          <div class="report-header">
+            <h3>📊 تقرير العملاء والزيارات</h3>
+            <div class="report-actions">
+              <button type="button" class="report-mini-btn" onclick="refreshCashierReport()">تحديث</button>
+              <button type="button" class="report-mini-btn orange-mini" onclick="exportCashierReportPDF()">تصدير PDF</button>
+            </div>
+          </div>
+
+          <div class="report-summary" id="reportSummary">
+            <div class="summary-chip">إجمالي العملاء: <strong id="repTotalCustomers">0</strong></div>
+            <div class="summary-chip">وصلوا للـ 5 مجاناً: <strong id="repFifthReady">0</strong></div>
+            <div class="summary-chip">صرفوا كارت مجاني: <strong id="repRedeemed">0</strong></div>
+          </div>
+
+          <div class="report-table-wrap">
+            <table class="report-table">
+              <thead>
+                <tr>
+                  <th>الاسم</th>
+                  <th>الرقم</th>
+                  <th>الزيارات</th>
+                  <th>حالة الـ 5 المجاني</th>
+                </tr>
+              </thead>
+              <tbody id="cashierReportBody">
+                <tr>
+                  <td colspan="4" class="report-empty">لا توجد بيانات بعد</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <canvas id="cardCanvas" width="900" height="540" class="hidden"></canvas>
+  <script src="app.js"></script>
+</body>
+</html>
